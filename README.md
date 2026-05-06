@@ -2,7 +2,7 @@
 
 ## 🚀 May The Fourth 2026 - Desafio 1
 
-Oi, eu sou o [seu nome aqui] e este é o espaço onde compartilho minha jornada de aprendizado durante o desafio **May The Fourth 2026**, realizado pelo [balta.io](https://balta.io). 👻
+Oi, eu sou o Gabriel Kobayashi Barboza e este é o espaço onde compartilho minha jornada de aprendizado durante o desafio **May The Fourth 2026**, realizado pelo [balta.io](https://balta.io). 👻
 
 Aqui você vai encontrar projetos, exercícios e códigos que estou desenvolvendo durante o desafio.
 
@@ -16,12 +16,12 @@ Utilizar a IA cruza sua lista de ingredientes com o tempo livre na sua agenda (A
 
 #### Nível 2 - API
 - Estruturar um projeto de IA
-  - Api, Ai, Core, Infra, Applicattion?
+  - Api, Ai, Core, Infra, Application?
 - Expor um endpoint que recebe a entrada do usuário e retorna a receita
 
-#### Nível 2 - Fullstack + IA
+#### Nível 3 - Fullstack + IA
 - Estruturar um projeto de IA
-  - Api, Ai, Core, Infra, Applicattion?, Frontend (Blazor Wasm)
+  - Api, Ai, Core, Infra, Application?, Frontend (Blazor Wasm)
 - Expor um endpoint que recebe a entrada do usuário e retorna a receita
 
 Neste processo eu aprendi:
