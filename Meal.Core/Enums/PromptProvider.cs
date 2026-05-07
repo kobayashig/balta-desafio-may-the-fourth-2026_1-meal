@@ -1,6 +1,6 @@
 namespace Meal.Core.Enums;
 
-public class PromptProvider
+public enum PromptProvider
 {
-    
+    File = 0
 }
