@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>77135c90-b8bc-45fc-b71c-6f118c8c06fd</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.0" />
+    <PackageReference Include="Scalar.AspNetCore" Version="2.14.11" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Meal.AI\Meal.AI.csproj" />
+    <ProjectReference Include="..\Meal.Core\Meal.Core.csproj" />
+    <ProjectReference Include="..\Meal.Infra\Meal.Infra.csproj" />
+  </ItemGroup>
+
+</Project>
